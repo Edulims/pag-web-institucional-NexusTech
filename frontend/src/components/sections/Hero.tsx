@@ -3,18 +3,54 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Rocket, Users, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SITE_NAME } from "@/lib/constants";
 import type { CSSProperties } from "react";
+import type { LucideIcon } from "lucide-react";
 
-const FLOATING_BADGES: { label: string; style: CSSProperties }[] = [
-  { label: "Next.js", style: { top: "8%", left: "-8%" } },
-  { label: "FastAPI", style: { top: "22%", right: "-10%" } },
-  { label: "AWS", style: { top: "50%", left: "-12%" } },
-  { label: "Python", style: { bottom: "22%", right: "-8%" } },
-  { label: "ISO 27001", style: { bottom: "8%", left: "-5%" } },
-  { label: "Docker", style: { top: "5%", right: "5%" } },
+interface HeroStat {
+  Icon: LucideIcon;
+  value: string;
+  label: string;
+  iconClass: string;
+  iconBg: string;
+  style: CSSProperties;
+  delay: number;
+  neonShadow: string;
+}
+
+const HERO_STATS: HeroStat[] = [
+  {
+    Icon: Rocket,
+    value: "150+",
+    label: "Projetos entregues",
+    iconClass: "text-primary",
+    iconBg: "bg-primary/15",
+    style: { top: "6%", right: "-2%" },
+    delay: 0,
+    neonShadow: "0 0 20px hsl(217 91% 60% / 0.35), 0 8px 32px rgba(0,0,0,0.45)",
+  },
+  {
+    Icon: Users,
+    value: "40+",
+    label: "Especialistas",
+    iconClass: "text-accent",
+    iconBg: "bg-accent/15",
+    style: { top: "46%", left: "-8%" },
+    delay: 0.4,
+    neonShadow: "0 0 20px hsl(280 100% 70% / 0.35), 0 8px 32px rgba(0,0,0,0.45)",
+  },
+  {
+    Icon: ShieldCheck,
+    value: "ISO 27001",
+    label: "Certificado",
+    iconClass: "text-green-400",
+    iconBg: "bg-green-400/15",
+    style: { bottom: "6%", right: "1%" },
+    delay: 0.8,
+    neonShadow: "0 0 20px rgba(74,222,128,0.3), 0 8px 32px rgba(0,0,0,0.45)",
+  },
 ];
 
 export function Hero() {
@@ -76,13 +112,13 @@ export function Hero() {
                 initial={{ opacity: 0, x: -40 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.25 }}
-                className="text-5xl md:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight leading-none text-foreground"
+                className="text-5xl md:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight leading-none"
               >
-                TRANSFORMANDO
+                <span className="text-foreground/90 text-glow-white">TRANSFORMANDO</span>
                 <br />
                 <span className="gradient-text">IDEIAS EM</span>
                 <br />
-                SOLUÇÕES
+                <span className="text-foreground text-glow-primary">SOLUÇÕES</span>
               </motion.h1>
             </div>
 
@@ -130,7 +166,7 @@ export function Hero() {
             </motion.p>
           </div>
 
-          {/* Coluna direita: foto + badges — hidden em mobile */}
+          {/* Coluna direita: foto + metric cards — hidden em mobile */}
           <motion.div
             initial={{ opacity: 0, x: 40 }}
             animate={{ opacity: 1, x: 0 }}
@@ -157,22 +193,32 @@ export function Hero() {
               <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
             </div>
 
-            {/* Badges flutuantes */}
-            {FLOATING_BADGES.map((badge, i) => (
+            {/* Metric cards flutuantes */}
+            {HERO_STATS.map(({ Icon, value, label, iconClass, iconBg, style, delay, neonShadow }) => (
               <motion.div
-                key={badge.label}
-                className="absolute px-3 py-1.5 rounded-full border border-primary/40 bg-card/90 text-xs font-medium backdrop-blur-sm text-foreground"
-                style={badge.style}
-                animate={{ y: [0, -6, 0] }}
-                transition={{
-                  repeat: Infinity,
-                  duration: 3,
-                  delay: i * 0.5,
-                  ease: "easeInOut",
-                }}
-                aria-label={`Tecnologia: ${badge.label}`}
+                key={label}
+                className="absolute"
+                style={style}
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 1 + delay, duration: 0.4, ease: "easeOut" }}
               >
-                {badge.label}
+                <div
+                  className="flex items-center gap-3 px-4 py-3 rounded-2xl border border-white/10 bg-card/85 backdrop-blur-md"
+                  style={{
+                    animation: `float ${3 + delay}s ease-in-out infinite`,
+                    animationDelay: `${delay}s`,
+                    boxShadow: neonShadow,
+                  }}
+                >
+                  <div className={`w-9 h-9 rounded-xl ${iconBg} flex items-center justify-center shrink-0`}>
+                    <Icon className={`h-4 w-4 ${iconClass}`} aria-hidden="true" />
+                  </div>
+                  <div>
+                    <p className={`text-sm font-bold leading-none ${iconClass}`}>{value}</p>
+                    <p className="text-xs text-muted-foreground mt-0.5 whitespace-nowrap">{label}</p>
+                  </div>
+                </div>
               </motion.div>
             ))}
           </motion.div>

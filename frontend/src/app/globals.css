@@ -109,6 +109,52 @@
   .container-content {
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
   }
+
+  /* Neon text glows */
+  .text-glow-primary {
+    text-shadow:
+      0 0 12px hsl(var(--primary) / 0.7),
+      0 0 28px hsl(var(--primary) / 0.4),
+      0 0 56px hsl(var(--primary) / 0.15);
+  }
+
+  .text-glow-accent {
+    text-shadow:
+      0 0 12px hsl(var(--accent) / 0.7),
+      0 0 28px hsl(var(--accent) / 0.4),
+      0 0 56px hsl(var(--accent) / 0.15);
+  }
+
+  .text-glow-white {
+    text-shadow:
+      0 0 10px rgba(255,255,255,0.35),
+      0 0 24px rgba(255,255,255,0.15);
+  }
+
+  /* Neon box glows */
+  .shadow-neon-primary {
+    box-shadow:
+      0 0 16px hsl(var(--primary) / 0.45),
+      0 0 32px hsl(var(--primary) / 0.2);
+  }
+
+  .shadow-neon-accent {
+    box-shadow:
+      0 0 16px hsl(var(--accent) / 0.45),
+      0 0 32px hsl(var(--accent) / 0.2);
+  }
+
+  .shadow-neon-green {
+    box-shadow:
+      0 0 16px rgba(74,222,128,0.4),
+      0 0 32px rgba(74,222,128,0.15);
+  }
+
+  .shadow-neon-yellow {
+    box-shadow:
+      0 0 16px rgba(250,204,21,0.4),
+      0 0 32px rgba(250,204,21,0.15);
+  }
 }
 
 /* Glows decorativos — blur reduzido em mobile para economizar compositing */

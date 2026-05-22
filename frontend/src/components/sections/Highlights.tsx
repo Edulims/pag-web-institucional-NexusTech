@@ -23,12 +23,12 @@ function StatCard({ stat, delay }: { stat: Stat; delay: number }) {
               "radial-gradient(ellipse at center, hsl(217 91% 60% / 0.07) 0%, transparent 70%)",
           }}
         />
-        {/* Linha decorativa superior */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-12 h-0.5 rounded-full bg-gradient-to-r from-primary to-accent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+        {/* Linha decorativa superior — sempre visível, brilha mais no hover */}
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-12 h-0.5 rounded-full bg-gradient-to-r from-primary to-accent opacity-30 group-hover:opacity-100 transition-opacity duration-300 shadow-neon-primary" />
 
-        <div className="text-5xl md:text-6xl font-bold gradient-text mb-2 leading-none">
+        <div className="text-5xl md:text-6xl font-bold gradient-text text-glow-primary mb-2 leading-none">
           {count}
-          <span className="text-accent">{stat.suffix}</span>
+          <span className="text-accent text-glow-accent">{stat.suffix}</span>
         </div>
         <p className="text-muted-foreground text-sm md:text-base">{stat.label}</p>
       </div>
@@ -62,11 +62,12 @@ export function Highlights() {
 
       <div className="relative container-content">
         <AnimatedSection className="text-center mb-14">
-          <p className="text-sm font-medium text-primary uppercase tracking-wider mb-3">
+          <p className="text-sm font-medium text-primary text-glow-primary uppercase tracking-wider mb-3">
             Resultados que falam
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Números que comprovam nossa entrega
+            Números que comprovam{" "}
+            <span className="text-primary text-glow-primary">nossa entrega</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto text-base">
             Mais de uma década construindo produtos que geram impacto real para as empresas dos nossos clientes.

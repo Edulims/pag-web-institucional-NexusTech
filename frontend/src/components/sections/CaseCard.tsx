@@ -14,7 +14,7 @@ export function CaseCard({ caseItem }: CaseCardProps) {
     <motion.article
       whileHover={{ y: -4 }}
       transition={{ duration: 0.2 }}
-      className="group flex flex-col bg-card border border-border/60 rounded-2xl overflow-hidden hover:border-primary/40 hover:shadow-lg hover:shadow-primary/10 transition-colors duration-300 w-full"
+      className="group flex flex-col bg-card border border-border/60 rounded-2xl overflow-hidden hover:border-primary/50 hover:shadow-neon-primary transition-all duration-300 w-full"
     >
       {/* Imagem 16:9 */}
       <div className="relative aspect-video overflow-hidden">
@@ -28,7 +28,7 @@ export function CaseCard({ caseItem }: CaseCardProps) {
         <div className="absolute inset-0 bg-gradient-to-t from-card/80 via-transparent to-transparent" />
         {/* Badge de categoria sobre a imagem */}
         <div className="absolute top-3 left-3">
-          <span className="px-3 py-1 rounded-full text-xs font-semibold bg-primary/90 text-primary-foreground backdrop-blur-sm">
+          <span className="px-3 py-1 rounded-full text-xs font-semibold bg-primary/90 text-primary-foreground backdrop-blur-sm shadow-neon-primary">
             {caseItem.category}
           </span>
         </div>
@@ -50,11 +50,11 @@ export function CaseCard({ caseItem }: CaseCardProps) {
         </p>
 
         {/* Resultado em destaque */}
-        <div className="rounded-xl bg-gradient-to-r from-primary/20 to-accent/20 border border-primary/30 px-4 py-3">
+        <div className="rounded-xl bg-gradient-to-r from-primary/20 to-accent/20 border border-primary/30 px-4 py-3 group-hover:border-primary/60 group-hover:shadow-neon-primary transition-all duration-300">
           <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
             Resultado
           </p>
-          <p className="text-sm font-bold text-foreground">{caseItem.result}</p>
+          <p className="text-sm font-bold text-primary text-glow-primary">{caseItem.result}</p>
         </div>
 
         {/* Tags */}
