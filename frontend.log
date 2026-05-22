@@ -1,0 +1,27 @@
+
+> pag-web-institucional-frontend@1.0.0 dev
+> next dev
+
+  Ôû▓ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ Ô£ô Starting...
+ Ô£ô Ready in 6.2s
+ Ôùï Compiling / ...
+ Ô£ô Compiled / in 13.1s (1319 modules)
+ GET / 200 in 13967ms
+ Ô£ô Compiled in 1625ms (650 modules)
+ Ôùï Compiling /quem-somos ...
+ Ô£ô Compiled /quem-somos in 1104ms (1319 modules)
+ GET /quem-somos/ 200 in 1268ms
+ Ôùï Compiling /cases ...
+ Ô£ô Compiled /cases in 1827ms (1336 modules)
+ Ôùï Compiling /contato ...
+ Ô£ô Compiled /contato in 2.9s (1398 modules)
+ GET /contato/ 200 in 165ms
+ Ô£ô Compiled in 7s (1412 modules)
+ GET /contato/ 200 in 192ms
+ GET /contato/ 200 in 76ms
+ GET /contato/ 200 in 92ms
+ GET /contato/ 200 in 101ms

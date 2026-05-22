@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"C:\\\\Users\\\\eduardo.lima.RAFITEC\\\\Documents\\\\projeto\\\\pag-web-institucional\")",
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "PowerShell(docker compose version *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell($env:PATH -split \";\")",
+      "PowerShell(winget list *)",
+      "PowerShell(npm *)",
+      "PowerShell(npm run *)",
+      "PowerShell(Start-Process \"http://localhost:3000\")",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(docker version *)",
+      "PowerShell(pip *)",
+      "PowerShell(& \"C:\\\\Users\\\\eduardo.lima.RAFITEC\\\\Documents\\\\projeto\\\\pag-web-institucional\\\\backend\\\\.venv\\\\Scripts\\\\python.exe\" --version)",
+      "PowerShell(& \"C:\\\\Users\\\\eduardo.lima.RAFITEC\\\\Documents\\\\projeto\\\\pag-web-institucional\\\\backend\\\\.venv\\\\Scripts\\\\python.exe\" -c \"import fastapi; print\\('fastapi ok'\\)\" 2>&1)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:8000/api/health\" -Method GET | ConvertTo-Json)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:8000/api/health\" -Method GET)",
+      "PowerShell(Start-Process \"http://localhost:3000/contato\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\eduardo.lima.RAFITEC\\\\Documents\\\\projeto\\\\pag-web-institucional\\\\docs\\\\superpowers\\\\specs\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\eduardo.lima.RAFITEC\\Documents\\projeto\\pag-web-institucional\\docs\\superpowers"
+    ]
+  }
+}

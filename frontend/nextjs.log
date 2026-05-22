@@ -1,0 +1,31 @@
+
+> pag-web-institucional-frontend@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 7.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 17.9s (1351 modules)
+ ✓ Compiled in 1665ms (669 modules)
+ GET / 200 in 65ms
+ GET / 200 in 105ms
+ ○ Compiling /quem-somos ...
+ ✓ Compiled /quem-somos in 1738ms (1345 modules)
+ ○ Compiling /cases ...
+ ✓ Compiled /contato in 4.4s (1422 modules)
+ GET / 200 in 130ms
+ GET /quem-somos/ 200 in 77ms
+ GET /cases/ 200 in 75ms
+ GET /contato/ 200 in 92ms
+ GET / 200 in 85ms
+ GET /quem-somos/ 200 in 319ms
+Deseja finalizar o arquivo em lotes (S/N)? 
