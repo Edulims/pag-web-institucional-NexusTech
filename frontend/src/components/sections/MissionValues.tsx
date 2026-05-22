@@ -43,7 +43,7 @@ export function MissionValues() {
               }}
             >
               <Image
-                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&q=80"
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&q=80"
                 alt="Equipe colaborando em projetos de tecnologia"
                 fill
                 unoptimized
@@ -60,7 +60,7 @@ export function MissionValues() {
           const isEven = i % 2 === 0;
 
           return (
-            <AnimatedSection key={value.title} delay={0.1}>
+            <AnimatedSection key={value.title} delay={i * 0.15}>
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 {/* Texto */}
                 <div className={`space-y-4 ${!isEven ? "lg:order-2" : ""}`}>

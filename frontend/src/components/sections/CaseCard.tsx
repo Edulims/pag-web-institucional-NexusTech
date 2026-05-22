@@ -6,7 +6,7 @@ import type { Case } from "@/types";
 
 interface CaseCardProps {
   caseItem: Case;
-  delay: number;
+  delay?: number;
 }
 
 export function CaseCard({ caseItem }: CaseCardProps) {
