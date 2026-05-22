@@ -1,137 +1,103 @@
+import Image from "next/image";
 import { Sparkles, Shield, Zap, Users } from "lucide-react";
 import { AnimatedSection } from "@/components/common/AnimatedSection";
 import { VALUES } from "@/lib/constants";
+import type { LucideIcon } from "lucide-react";
 
-const iconMap = {
-  Sparkles,
-  Shield,
-  Zap,
-  Users,
-} as const;
+const iconMap: Record<string, LucideIcon> = { Sparkles, Shield, Zap, Users };
+
+const VALUE_IMAGES = [
+  "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&q=80",
+  "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700&q=80",
+  "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=700&q=80",
+  "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700&q=80",
+];
 
 export function MissionValues() {
   return (
-    <section className="section-padding relative overflow-hidden">
-      {/* Fundo com degrade sutil */}
-      <div className="absolute inset-0 bg-card/30 pointer-events-none" />
-      <div
-        className="glow-blob absolute right-0 top-1/4 w-[500px] h-[500px] opacity-10 pointer-events-none"
-        style={{
-          background:
-            "radial-gradient(circle, hsl(280 100% 70% / 0.5) 0%, transparent 70%)",
-          filter: "blur(60px)",
-        }}
-      />
-
-      <div className="relative container-content">
-        {/* Mission */}
-        <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center mb-28">
-          <AnimatedSection direction="left">
-            <p className="text-sm font-medium text-primary uppercase tracking-wider mb-3">
-              Nossa Missão
-            </p>
-            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
-              Tecnologia como{" "}
-              <span className="gradient-text">alavanca de negócio</span>
-            </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Acreditamos que a tecnologia certa, implementada da forma certa, tem o poder de
-              transformar completamente um negócio. Nossa missão é ser o parceiro que faz isso
-              acontecer — com rigor técnico, criatividade e comprometimento com resultados reais.
-            </p>
-
-            {/* Mini-lista de diferenciais */}
-            <ul className="space-y-3">
-              {[
-                "Arquitetura robusta e escalável desde o dia 1",
-                "Segurança e conformidade como prioridade",
-                "Entrega contínua com foco em ROI",
-              ].map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-muted-foreground">
-                  <span className="mt-0.5 w-5 h-5 flex-shrink-0 rounded-full bg-primary/20 flex items-center justify-center">
-                    <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-                  </span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </AnimatedSection>
-
-          <AnimatedSection direction="right" className="relative">
-            {/* Card visual de destaque */}
-            <div className="relative aspect-square rounded-2xl bg-gradient-to-br from-primary/20 via-card to-accent/20 border border-border overflow-hidden flex items-center justify-center p-12 group hover:border-primary/40 transition-colors duration-300">
-              {/* Grid decorativo */}
-              <div
-                className="absolute inset-0 opacity-5"
-                style={{
-                  backgroundImage:
-                    "linear-gradient(hsl(var(--border)) 1px, transparent 1px), linear-gradient(to right, hsl(var(--border)) 1px, transparent 1px)",
-                  backgroundSize: "32px 32px",
-                }}
-              />
-              {/* Glow central */}
-              <div
-                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-                style={{
-                  background:
-                    "radial-gradient(ellipse at center, hsl(217 91% 60% / 0.1), transparent 70%)",
-                }}
-              />
-              <div className="relative text-center">
-                <div className="text-8xl font-bold gradient-text mb-4 leading-none">8+</div>
-                <div className="text-foreground font-semibold text-xl mb-1">Anos inovando</div>
-                <div className="text-muted-foreground text-sm">e entregando resultados</div>
-              </div>
+    <section className="section-padding">
+      <div className="container-content space-y-24">
+        {/* Bloco Missão */}
+        <AnimatedSection>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <p className="text-sm font-medium text-primary uppercase tracking-wider">
+                Nossa Missão
+              </p>
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
+                Tecnologia que{" "}
+                <span className="gradient-text">transforma</span> negócios
+              </h2>
+              <p className="text-muted-foreground text-lg leading-relaxed">
+                Somos uma empresa de tecnologia focada em criar experiências
+                digitais excepcionais. Acreditamos que tecnologia de qualidade
+                deve ser acessível e gerar impacto real nos negócios dos nossos
+                clientes.
+              </p>
             </div>
-          </AnimatedSection>
-        </div>
-
-        {/* Values */}
-        <AnimatedSection className="text-center mb-12">
-          <p className="text-sm font-medium text-primary uppercase tracking-wider mb-3">
-            Nossos Valores
-          </p>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            O que nos guia em cada projeto
-          </h2>
-          <p className="text-muted-foreground max-w-xl mx-auto">
-            Princípios que moldam cada decisão de arquitetura, design e entrega.
-          </p>
+            <div
+              className="relative rounded-2xl overflow-hidden border border-primary/20"
+              style={{
+                aspectRatio: "4/3",
+                boxShadow: "0 0 40px hsl(217 91% 60% / 0.15)",
+              }}
+            >
+              <Image
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&q=80"
+                alt="Equipe colaborando em projetos de tecnologia"
+                fill
+                unoptimized
+                className="object-cover"
+              />
+            </div>
+          </div>
         </AnimatedSection>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {VALUES.map((value, i) => {
-            const Icon = iconMap[value.icon as keyof typeof iconMap] ?? Sparkles;
-            return (
-              <AnimatedSection key={value.title} delay={i * 0.1}>
-                <div className="relative p-6 rounded-xl border border-border bg-card hover:border-primary/50 transition-all duration-300 group overflow-hidden h-full">
-                  {/* Glow de fundo no hover */}
-                  <div
-                    className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl pointer-events-none"
-                    style={{
-                      background:
-                        "radial-gradient(ellipse at top left, hsl(217 91% 60% / 0.08), transparent 60%)",
-                    }}
-                  />
-                  {/* Número decorativo de fundo */}
-                  <span className="absolute top-3 right-4 text-7xl font-bold text-border/20 select-none leading-none">
-                    {(i + 1).toString().padStart(2, "0")}
-                  </span>
+        {/* Valores alternados */}
+        {VALUES.map((value, i) => {
+          const Icon = iconMap[value.icon];
+          const imageUrl = VALUE_IMAGES[i] ?? VALUE_IMAGES[0];
+          const isEven = i % 2 === 0;
 
-                  <div className="relative">
-                    <div className="p-3 rounded-lg bg-primary/10 w-fit mb-4 group-hover:bg-primary/20 transition-colors">
-                      <Icon className="h-6 w-6 text-primary" />
-                    </div>
-                    <h3 className="font-semibold text-foreground text-lg mb-2">{value.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">
-                      {value.description}
-                    </p>
+          return (
+            <AnimatedSection key={value.title} delay={0.1}>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                {/* Texto */}
+                <div className={`space-y-4 ${!isEven ? "lg:order-2" : ""}`}>
+                  <div className="inline-flex items-center gap-3">
+                    {Icon && (
+                      <Icon
+                        className="h-6 w-6 text-accent shrink-0"
+                        aria-hidden="true"
+                      />
+                    )}
+                    <h3 className="text-2xl md:text-3xl font-bold text-foreground">
+                      {value.title}
+                    </h3>
                   </div>
+                  <p className="text-muted-foreground text-lg leading-relaxed">
+                    {value.description}
+                  </p>
                 </div>
-              </AnimatedSection>
-            );
-          })}
-        </div>
+
+                {/* Imagem */}
+                <div
+                  className={`relative rounded-2xl overflow-hidden border border-border/40 ${!isEven ? "lg:order-1" : ""}`}
+                  style={{ aspectRatio: "4/3" }}
+                >
+                  <Image
+                    src={imageUrl}
+                    alt={value.title}
+                    fill
+                    unoptimized
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-accent/10" />
+                </div>
+              </div>
+            </AnimatedSection>
+          );
+        })}
       </div>
     </section>
   );
