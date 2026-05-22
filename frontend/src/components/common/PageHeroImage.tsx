@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
@@ -10,7 +11,7 @@ interface PageHeroImageProps {
   description: string;
   imageUrl: string;
   imageAlt: string;
-  children?: React.ReactNode;
+  children?: ReactNode;
 }
 
 export function PageHeroImage({

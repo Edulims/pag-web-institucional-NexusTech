@@ -1,3 +1,5 @@
+import type { Testimonial } from "@/types";
+
 export const SITE_NAME = "Nexus Tech";
 export const SITE_TAGLINE = "Transformando ideias em soluções digitais";
 export const SITE_DESCRIPTION =
@@ -159,7 +161,7 @@ export const CONTACT_INFO = {
   instagram: "https://instagram.com/nexustech",
 };
 
-export const TESTIMONIALS = [
+export const TESTIMONIALS: Testimonial[] = [
   {
     quote: "A Nexus entregou uma plataforma que triplicou nossos pedidos online. Em 3 meses já tínhamos ROI positivo.",
     author: "João Silva",
