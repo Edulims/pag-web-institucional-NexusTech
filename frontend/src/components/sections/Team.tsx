@@ -1,11 +1,20 @@
 "use client";
 
 import { useRef } from "react";
+import Image from "next/image";
 import { Linkedin } from "lucide-react";
 import { AnimatedSection } from "@/components/common/AnimatedSection";
 import { TEAM } from "@/lib/constants";
 
-function TeamCard({ member, delay }: { member: typeof TEAM[0]; delay: number }) {
+function TeamCard({
+  member,
+  delay,
+  gradientClass,
+}: {
+  member: (typeof TEAM)[0];
+  delay: number;
+  gradientClass: string;
+}) {
   const cardRef = useRef<HTMLDivElement>(null);
 
   const handleMouseEnter = () => {
@@ -23,19 +32,10 @@ function TeamCard({ member, delay }: { member: typeof TEAM[0]; delay: number }) 
 
   const handleMouseLeave = () => {
     if (!cardRef.current) return;
-    cardRef.current.style.transform = "perspective(1000px) rotateX(0) rotateY(0) scale(1)";
+    cardRef.current.style.transform =
+      "perspective(1000px) rotateX(0) rotateY(0) scale(1)";
     cardRef.current.style.willChange = "auto";
   };
-
-  // Gradientes variados por posição de índice
-  const avatarGradients = [
-    "from-primary to-accent",
-    "from-accent to-primary",
-    "from-primary via-accent to-primary",
-    "from-accent via-primary to-accent",
-  ];
-  const gradientClass =
-    avatarGradients[TEAM.indexOf(member) % avatarGradients.length];
 
   return (
     <AnimatedSection delay={delay}>
@@ -53,22 +53,30 @@ function TeamCard({ member, delay }: { member: typeof TEAM[0]; delay: number }) 
         />
 
         <div className="p-6 text-center">
-          {/* Avatar */}
-          <div className="relative mx-auto mb-4 w-fit">
-            <div
-              className={`w-20 h-20 rounded-full bg-gradient-to-br ${gradientClass} flex items-center justify-center text-2xl font-bold text-white shadow-lg`}
-            >
-              {member.name.charAt(0)}
+          {/* Avatar com foto real */}
+          <div className="relative mx-auto mb-4 w-20 h-20">
+            <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-border group-hover:border-primary/50 transition-colors shadow-lg">
+              <Image
+                src={member.avatar}
+                alt={`Foto de ${member.name}`}
+                fill
+                unoptimized
+                className="object-cover"
+              />
             </div>
-            {/* Ring decorativo */}
+            {/* Ring decorativo no hover */}
             <div
               className={`absolute -inset-1 rounded-full bg-gradient-to-br ${gradientClass} opacity-0 group-hover:opacity-20 blur-sm transition-opacity duration-300 -z-10`}
             />
           </div>
 
-          <h3 className="font-semibold text-foreground text-lg leading-tight">{member.name}</h3>
+          <h3 className="font-semibold text-foreground text-lg leading-tight">
+            {member.name}
+          </h3>
           <p className="text-primary text-sm font-medium mb-3">{member.role}</p>
-          <p className="text-muted-foreground text-sm leading-relaxed mb-5">{member.bio}</p>
+          <p className="text-muted-foreground text-sm leading-relaxed mb-5">
+            {member.bio}
+          </p>
 
           <a
             href={member.linkedin}
@@ -86,10 +94,16 @@ function TeamCard({ member, delay }: { member: typeof TEAM[0]; delay: number }) 
   );
 }
 
+const avatarGradients = [
+  "from-primary to-accent",
+  "from-accent to-primary",
+  "from-primary via-accent to-primary",
+  "from-accent via-primary to-accent",
+];
+
 export function Team() {
   return (
     <section className="section-padding relative overflow-hidden">
-      {/* Glow de fundo sutil */}
       <div
         className="glow-blob absolute left-0 bottom-0 w-[400px] h-[400px] opacity-10 pointer-events-none"
         style={{
@@ -109,18 +123,22 @@ export function Team() {
             <span className="gradient-text">magia</span>
           </h2>
           <p className="text-muted-foreground max-w-xl mx-auto">
-            Um time multidisciplinar apaixonado por tecnologia e comprometido com a excelência
-            em cada projeto que entregamos.
+            Um time multidisciplinar apaixonado por tecnologia e comprometido
+            com a excelência em cada projeto que entregamos.
           </p>
         </AnimatedSection>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {TEAM.map((member, i) => (
-            <TeamCard key={member.name} member={member} delay={i * 0.1} />
+            <TeamCard
+              key={member.name}
+              member={member}
+              delay={i * 0.1}
+              gradientClass={avatarGradients[i % avatarGradients.length]}
+            />
           ))}
         </div>
 
-        {/* CTA de recrutamento */}
         <AnimatedSection delay={0.5} direction="none" className="mt-16 text-center">
           <div className="inline-flex flex-col items-center gap-3 p-6 rounded-2xl border border-dashed border-primary/30 bg-primary/5 max-w-md mx-auto">
             <p className="text-muted-foreground text-sm">
