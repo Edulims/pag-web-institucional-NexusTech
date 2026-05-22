@@ -10,6 +10,14 @@ const Hero = dynamic(
   }
 );
 
+const PartnerMarquee = dynamic(
+  () =>
+    import("@/components/sections/PartnerMarquee").then(
+      (m) => m.PartnerMarquee
+    ),
+  { ssr: false }
+);
+
 const Highlights = dynamic(
   () => import("@/components/sections/Highlights").then((m) => m.Highlights),
   { ssr: false }
@@ -23,6 +31,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <PartnerMarquee />
       <Highlights />
     </>
   );
