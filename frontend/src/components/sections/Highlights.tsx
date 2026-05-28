@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useCountUp } from "@/hooks/useCountUp";
 import { AnimatedSection } from "@/components/common/AnimatedSection";
 import { STATS } from "@/lib/constants";
@@ -39,17 +38,6 @@ function StatCard({ stat, delay }: { stat: Stat; delay: number }) {
 export function Highlights() {
   return (
     <section className="section-padding relative overflow-hidden">
-      {/* Foto de fundo sutil — apenas desktop */}
-      <div className="absolute inset-0 hidden md:block opacity-[0.05] pointer-events-none">
-        <Image
-          src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&q=60"
-          alt=""
-          fill
-          unoptimized
-          className="object-cover"
-          aria-hidden="true"
-        />
-      </div>
       {/* Fundo com gradiente sutil */}
       <div className="absolute inset-0 bg-card/40 border-y border-border pointer-events-none" />
       <div

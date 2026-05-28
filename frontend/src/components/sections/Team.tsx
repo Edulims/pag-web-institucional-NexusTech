@@ -60,7 +60,8 @@ function TeamCard({
                 src={member.avatar}
                 alt={`Foto de ${member.name}`}
                 fill
-                unoptimized
+                sizes="80px"
+                loading="lazy"
                 className="object-cover"
               />
             </div>

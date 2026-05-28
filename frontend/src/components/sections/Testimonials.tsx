@@ -42,7 +42,8 @@ export function Testimonials() {
                       src={t.avatar}
                       alt={`Foto de ${t.author}`}
                       fill
-                      unoptimized
+                      sizes="56px"
+                      loading="lazy"
                       className="object-cover"
                     />
                   </div>

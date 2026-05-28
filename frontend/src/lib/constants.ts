@@ -24,28 +24,28 @@ export const TEAM = [
     name: "Eduardo Lima",
     role: "CEO & Fundador",
     bio: "Visionário em tecnologia com mais de 10 anos transformando negócios através da inovação digital.",
-    avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+    avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80&fm=webp&auto=format",
     linkedin: "#",
   },
   {
     name: "Ana Costa",
     role: "CTO",
     bio: "Especialista em arquitetura de sistemas e segurança, ex-engenheira de grandes empresas de tecnologia.",
-    avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+    avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80&fm=webp&auto=format",
     linkedin: "#",
   },
   {
     name: "Carlos Mendes",
     role: "Head de Design",
     bio: "Designer premiado com foco em experiências que unem beleza e funcionalidade.",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80&fm=webp&auto=format",
     linkedin: "#",
   },
   {
     name: "Lucia Ferreira",
     role: "Head de Projetos",
     bio: "PMP certificada com histórico comprovado de entrega de projetos complexos no prazo.",
-    avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80",
+    avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80&fm=webp&auto=format",
     linkedin: "#",
   },
 ];
@@ -83,7 +83,7 @@ export const CASES = [
       "Desenvolvimento de plataforma completa de vendas B2B com integração a ERP, processamento de pedidos em tempo real e painel analítico avançado.",
     result: "340% aumento no volume de pedidos online",
     tags: ["Next.js", "FastAPI", "PostgreSQL", "Redis"],
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80&fm=webp&auto=format",
   },
   {
     id: 2,
@@ -94,7 +94,7 @@ export const CASES = [
       "Aplicativo móvel e web para rastreamento em tempo real de frotas, otimização de rotas com IA e gestão de motoristas.",
     result: "28% redução nos custos de combustível",
     tags: ["React Native", "Python", "ML", "Maps API"],
-    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80&fm=webp&auto=format",
   },
   {
     id: 3,
@@ -105,7 +105,7 @@ export const CASES = [
       "Portal seguro para gestão de investimentos com autenticação multi-fator, dashboard analítico e relatórios automatizados.",
     result: "ISO 27001 certificado em 6 meses",
     tags: ["React", "FastAPI", "PostgreSQL", "OAuth2"],
-    image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=80&fm=webp&auto=format",
   },
   {
     id: 4,
@@ -116,7 +116,7 @@ export const CASES = [
       "Prontuário eletrônico integrado com telemedicina, agendamento online e gestão de laudos com conformidade LGPD total.",
     result: "15.000 consultas/mês gerenciadas",
     tags: ["Vue.js", "Django", "FHIR", "WebRTC"],
-    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80&fm=webp&auto=format",
   },
   {
     id: 5,
@@ -127,7 +127,7 @@ export const CASES = [
       "Plataforma de monitoramento e controle de equipamentos industriais com alertas inteligentes e manutenção preditiva.",
     result: "60% menos paradas não planejadas",
     tags: ["Python", "MQTT", "InfluxDB", "Grafana"],
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80&fm=webp&auto=format",
   },
   {
     id: 6,
@@ -138,7 +138,7 @@ export const CASES = [
       "Plataforma de cursos online com sistema de gamificação, certificados em blockchain e streaming de vídeo adaptativo.",
     result: "50.000 alunos ativos em 12 meses",
     tags: ["Next.js", "Node.js", "Web3", "Cloudflare"],
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80&fm=webp&auto=format",
   },
 ];
 
@@ -167,7 +167,7 @@ export const TESTIMONIALS: Testimonial[] = [
     author: "João Silva",
     role: "CEO",
     company: "Distribuidora Nacional",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80&fm=webp&auto=format",
     result: "340% pedidos",
   },
   {
@@ -175,7 +175,7 @@ export const TESTIMONIALS: Testimonial[] = [
     author: "Maria Torres",
     role: "CTO",
     company: "TransLog Brasil",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=100&q=80&fm=webp&auto=format",
     result: "28% redução",
   },
   {
@@ -183,7 +183,7 @@ export const TESTIMONIALS: Testimonial[] = [
     author: "Pedro Alves",
     role: "CTO",
     company: "FinanceiroX",
-    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80&fm=webp&auto=format",
     result: "ISO 27001",
   },
 ];

@@ -183,10 +183,10 @@ export function Hero() {
               }}
             >
               <Image
-                src="https://images.unsplash.com/photo-1607705703571-c5a8695f18f6?w=800&q=80"
+                src="https://images.unsplash.com/photo-1607705703571-c5a8695f18f6?w=900&q=85&fm=webp&auto=format"
                 alt="Desenvolvedor trabalhando com código em ambiente de alta tecnologia"
                 fill
-                unoptimized
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
                 priority
               />

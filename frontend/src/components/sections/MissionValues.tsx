@@ -7,10 +7,10 @@ import type { LucideIcon } from "lucide-react";
 const iconMap: Record<string, LucideIcon> = { Sparkles, Shield, Zap, Users };
 
 const VALUE_IMAGES = [
-  "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&q=80",
-  "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700&q=80",
-  "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=700&q=80",
-  "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700&q=80",
+  "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&q=80&fm=webp&auto=format",
+  "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700&q=80&fm=webp&auto=format",
+  "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=700&q=80&fm=webp&auto=format",
+  "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700&q=80&fm=webp&auto=format",
 ];
 
 export function MissionValues() {
@@ -43,10 +43,11 @@ export function MissionValues() {
               }}
             >
               <Image
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&q=80"
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&q=80&fm=webp&auto=format"
                 alt="Equipe colaborando em projetos de tecnologia"
                 fill
-                unoptimized
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                loading="lazy"
                 className="object-cover"
               />
             </div>
@@ -89,7 +90,8 @@ export function MissionValues() {
                     src={imageUrl}
                     alt={value.title}
                     fill
-                    unoptimized
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    loading="lazy"
                     className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-accent/10" />
