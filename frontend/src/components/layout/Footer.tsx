@@ -104,7 +104,7 @@ export function Footer() {
             © 2025 {SITE_NAME}. Todos os direitos reservados.
           </p>
           <p className="text-xs text-muted-foreground">
-            Construído com Next.js, FastAPI e muito cafe
+            Construído com Next.js, FastAPI e muito café
           </p>
         </div>
       </div>
