@@ -1,16 +1,10 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import { PageHeroImage } from "@/components/common/PageHeroImage";
-
-const MissionValues = dynamic(
-  () =>
-    import("@/components/sections/MissionValues").then((m) => m.MissionValues),
-  { ssr: false }
-);
+import { MissionValues } from "@/components/sections/MissionValues";
 
 const Team = dynamic(
-  () => import("@/components/sections/Team").then((m) => m.Team),
-  { ssr: false }
+  () => import("@/components/sections/Team").then((m) => m.Team)
 );
 
 export const metadata: Metadata = {
@@ -26,7 +20,7 @@ export default function QuemSomosPage() {
         title="Quem"
         titleAccent="Somos"
         description="Um time apaixonado por tecnologia, comprometido em transformar ideias em soluções digitais excepcionais."
-        imageUrl="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1400&q=80"
+        imageUrl="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1400&q=75&fm=webp&auto=format"
         imageAlt="Equipe Nexus Tech reunida"
       />
       <MissionValues />

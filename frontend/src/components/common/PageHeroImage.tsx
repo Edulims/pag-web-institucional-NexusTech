@@ -1,8 +1,5 @@
-"use client";
-
 import type { ReactNode } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
 
 interface PageHeroImageProps {
   badge?: string;
@@ -29,28 +26,19 @@ export function PageHeroImage({
         src={imageUrl}
         alt={imageAlt}
         fill
-        unoptimized
+        sizes="100vw"
         className="object-cover"
         priority
       />
       <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background" />
 
-      <div className="relative z-10 container-content text-center">
+      <div className="relative z-10 container-content text-center animate-fade-in">
         {badge && (
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-sm font-medium text-primary uppercase tracking-wider mb-3"
-          >
+          <p className="text-sm font-medium text-primary uppercase tracking-wider mb-3">
             {badge}
-          </motion.p>
+          </p>
         )}
-        <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.1 }}
-          className="text-4xl md:text-6xl font-bold text-foreground mb-6"
-        >
+        <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
           {title}
           {titleAccent && (
             <>
@@ -58,25 +46,11 @@ export function PageHeroImage({
               <span className="gradient-text">{titleAccent}</span>
             </>
           )}
-        </motion.h1>
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed"
-        >
+        </h1>
+        <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
           {description}
-        </motion.p>
-        {children && (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3 }}
-            className="mt-8"
-          >
-            {children}
-          </motion.div>
-        )}
+        </p>
+        {children && <div className="mt-8">{children}</div>}
       </div>
     </section>
   );

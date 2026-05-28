@@ -3,15 +3,11 @@ import dynamic from "next/dynamic";
 import { PageHeroImage } from "@/components/common/PageHeroImage";
 
 const ContactForm = dynamic(
-  () =>
-    import("@/components/sections/ContactForm").then((m) => m.ContactForm),
-  { ssr: false }
+  () => import("@/components/sections/ContactForm").then((m) => m.ContactForm)
 );
 
 const ContactInfo = dynamic(
-  () =>
-    import("@/components/sections/ContactInfo").then((m) => m.ContactInfo),
-  { ssr: false }
+  () => import("@/components/sections/ContactInfo").then((m) => m.ContactInfo)
 );
 
 export const metadata: Metadata = {
@@ -27,7 +23,7 @@ export default function ContatoPage() {
         title="Vamos construir"
         titleAccent="algo juntos?"
         description="Conte-nos sobre seu projeto. Respondemos em até 24 horas."
-        imageUrl="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1400&q=80"
+        imageUrl="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1400&q=75&fm=webp&auto=format"
         imageAlt="Escritório moderno à noite"
       />
 

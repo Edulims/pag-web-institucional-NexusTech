@@ -194,6 +194,11 @@
   100% { background-position: 200% center; }
 }
 
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -220,7 +225,7 @@
 }
 
 .animate-fade-in {
-  animation: fadeIn 0.6s ease both;
+  animation: fadeIn 0.3s ease both;
 }
 
 .animate-scroll-bounce {

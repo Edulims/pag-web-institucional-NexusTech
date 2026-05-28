@@ -30,7 +30,15 @@ function AnimatedSectionBase({
     const el = ref.current;
     if (!el) return;
 
-    const reveal = () => {
+    const revealInstant = () => {
+      el.style.transition = "none";
+      el.classList.add("opacity-100", "translate-x-0", "translate-y-0");
+      el.classList.remove("opacity-0");
+      const offset = directionStyles[direction];
+      if (offset) el.classList.remove(offset);
+    };
+
+    const revealAnimated = () => {
       el.style.transitionDelay = `${delay}s`;
       el.classList.add("opacity-100", "translate-x-0", "translate-y-0");
       el.classList.remove("opacity-0");
@@ -38,10 +46,10 @@ function AnimatedSectionBase({
       if (offset) el.classList.remove(offset);
     };
 
-    // Elementos já visíveis no viewport (above-the-fold) revelam imediatamente
+    // Elementos já visíveis no viewport revelam sem animação (instant)
     const rect = el.getBoundingClientRect();
     if (rect.top < window.innerHeight && rect.bottom > 0) {
-      reveal();
+      revealInstant();
       return;
     }
 
@@ -49,7 +57,7 @@ function AnimatedSectionBase({
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          reveal();
+          revealAnimated();
           observer.disconnect();
         }
       },
@@ -64,7 +72,7 @@ function AnimatedSectionBase({
     <div
       ref={ref}
       className={cn(
-        "opacity-0 transition-all duration-500 ease-out",
+        "opacity-0 transition-[opacity,transform] duration-[420ms] ease-out",
         directionStyles[direction],
         className
       )}
