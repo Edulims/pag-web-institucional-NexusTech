@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Store, Clock, Star } from "lucide-react";
+import { ArrowRight, Clock, MessagesSquare, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SITE_NAME } from "@/lib/constants";
 import type { CSSProperties } from "react";
@@ -22,9 +22,9 @@ interface HeroStat {
 
 const HERO_STATS: HeroStat[] = [
   {
-    Icon: Store,
-    value: "+120",
-    label: "Negócios atendidos",
+    Icon: Clock,
+    value: "24/7",
+    label: "No automático",
     iconClass: "text-primary",
     iconBg: "bg-primary/15",
     style: { top: "6%", right: "-2%" },
@@ -32,9 +32,9 @@ const HERO_STATS: HeroStat[] = [
     neonShadow: "0 0 20px hsl(217 91% 60% / 0.35), 0 8px 32px rgba(0,0,0,0.45)",
   },
   {
-    Icon: Clock,
-    value: "14 dias",
-    label: "1ª automação no ar",
+    Icon: MessagesSquare,
+    value: "Multicanal",
+    label: "Todos os canais",
     iconClass: "text-accent",
     iconBg: "bg-accent/15",
     style: { top: "46%", left: "-8%" },
@@ -42,14 +42,14 @@ const HERO_STATS: HeroStat[] = [
     neonShadow: "0 0 20px hsl(280 100% 70% / 0.35), 0 8px 32px rgba(0,0,0,0.45)",
   },
   {
-    Icon: Star,
-    value: "4.9/5",
-    label: "Satisfação",
-    iconClass: "text-yellow-400",
-    iconBg: "bg-yellow-400/15",
+    Icon: ShieldCheck,
+    value: "Segurança",
+    label: "Dados & LGPD",
+    iconClass: "text-green-400",
+    iconBg: "bg-green-400/15",
     style: { bottom: "6%", right: "1%" },
     delay: 0.8,
-    neonShadow: "0 0 20px rgba(250,204,21,0.3), 0 8px 32px rgba(0,0,0,0.45)",
+    neonShadow: "0 0 20px rgba(74,222,128,0.3), 0 8px 32px rgba(0,0,0,0.45)",
   },
 ];
 
@@ -159,12 +159,11 @@ export function Hero() {
               transition={{ delay: 0.6 }}
               className="text-sm text-muted-foreground"
             >
-              <span className="text-foreground font-semibold">+120</span>{" "}
-              negócios ·{" "}
-              <span className="text-foreground font-semibold">14 dias</span> pra
-              ativar ·{" "}
-              <span className="text-foreground font-semibold">70%</span> mais
-              barato
+              <span className="text-foreground font-semibold">Setup incluso</span>{" "}
+              ·{" "}
+              <span className="text-foreground font-semibold">sem fidelidade</span>{" "}
+              · atende{" "}
+              <span className="text-foreground font-semibold">todo o Brasil</span>
             </motion.p>
           </div>
 

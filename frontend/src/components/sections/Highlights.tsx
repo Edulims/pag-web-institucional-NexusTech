@@ -51,14 +51,14 @@ export function Highlights() {
       <div className="relative container-content">
         <AnimatedSection className="text-center mb-14">
           <p className="text-sm font-medium text-primary text-glow-primary uppercase tracking-wider mb-3">
-            Resultados na prática
+            Por que a Simplifica.AI
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Números que mostram{" "}
-            <span className="text-primary text-glow-primary">o que muda</span>
+            O que você pode contar{" "}
+            <span className="text-primary text-glow-primary">desde o dia 1</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto text-base">
-            Quando a IA entra na operação, o comércio local economiza tempo, recupera vendas e para de pagar caro por sistema.
+            Empresa nova, tecnologia de ponta: atendimento multicanal no automático, setup por nossa conta e sem fidelidade.
           </p>
         </AnimatedSection>
 

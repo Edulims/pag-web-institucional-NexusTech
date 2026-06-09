@@ -7,16 +7,18 @@ export const SITE_DESCRIPTION =
 
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "Quem Somos", href: "/quem-somos" },
+  { label: "Soluções", href: "/solucoes" },
+  { label: "Planos", href: "/planos" },
   { label: "Cases", href: "/cases" },
+  { label: "Quem Somos", href: "/quem-somos" },
   { label: "Contato", href: "/contato" },
 ];
 
 export const STATS = [
-  { value: 120, suffix: "+", label: "Pequenos negócios atendidos" },
-  { value: 14, suffix: " dias", label: "Para a 1ª automação no ar" },
-  { value: 70, suffix: "%", label: "Mais barato que sistemas famosos" },
-  { value: 98, suffix: "%", label: "Satisfação dos clientes ativos" },
+  { value: 24, suffix: "/7", label: "Atendimento no automático" },
+  { value: 5, suffix: "", label: "Canais de atendimento integrados" },
+  { value: 1, suffix: "h", label: "Resposta no horário útil" },
+  { value: 100, suffix: "%", label: "Remoto, em todo o Brasil" },
 ];
 
 // Pilares da Simplifica.AI — usados em MissionValues (icon = chave do iconMap)
@@ -109,7 +111,8 @@ export const PLANS: Plan[] = [
     highlight: true,
     features: [
       "Tudo do Essencial +",
-      "Robô de WhatsApp 24/7",
+      "Robô de atendimento 24/7 multicanal",
+      "WhatsApp, Instagram, Facebook e Teams",
       "Painel de IA “o que mais vende”",
       "Disparos de promoção",
       "3 usuários · suporte prioritário",
@@ -175,14 +178,17 @@ export const TESTIMONIALS: Testimonial[] = [
   },
 ];
 
-// Ferramentas que o cliente já usa e com as quais a Simplifica.AI conversa
+// Canais e ferramentas com os quais a IA da Simplifica.AI conversa.
+// O atendimento é multicanal — não só WhatsApp.
 export const INTEGRATIONS = [
   "WhatsApp",
+  "Instagram",
+  "Facebook / Messenger",
+  "Telegram",
+  "Microsoft Teams",
   "Planilha / Excel",
   "Impressora de cupom",
-  "Tablet & Celular",
   "PIX & Maquininha",
   "Cardápio digital",
-  "Instagram",
   "Agenda online",
 ];

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { PageHeroImage } from "@/components/common/PageHeroImage";
 import { MissionValues } from "@/components/sections/MissionValues";
-import { ProcessSteps } from "@/components/sections/ProcessSteps";
 
 export const metadata: Metadata = {
   title: "Quem Somos",
@@ -21,7 +20,6 @@ export default function QuemSomosPage() {
         imageAlt="Equipe Simplifica.AI em reunião de trabalho"
       />
       <MissionValues />
-      <ProcessSteps />
     </>
   );
 }

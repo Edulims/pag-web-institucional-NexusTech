@@ -57,26 +57,26 @@ export function HomeCTA() {
             </Button>
           </div>
 
-          {/* Social proof numbers */}
+          {/* Diferenciais — verdadeiros para uma empresa nova */}
           <div className="flex items-center justify-center gap-8 md:gap-16 text-center">
             <div>
-              <p className="text-2xl font-bold text-foreground">+120</p>
+              <p className="text-2xl font-bold text-foreground">Setup incluso</p>
               <p className="text-xs text-muted-foreground uppercase tracking-wider mt-0.5">
-                Negócios atendidos
+                A gente configura
               </p>
             </div>
             <div className="w-px h-8 bg-border" />
             <div>
-              <p className="text-2xl font-bold text-foreground">14 dias</p>
+              <p className="text-2xl font-bold text-foreground">Sem fidelidade</p>
               <p className="text-xs text-muted-foreground uppercase tracking-wider mt-0.5">
-                Pra ativar
+                Cancele quando quiser
               </p>
             </div>
             <div className="w-px h-8 bg-border" />
             <div>
-              <p className="text-2xl font-bold text-foreground">4.9/5</p>
+              <p className="text-2xl font-bold text-foreground">100% remoto</p>
               <p className="text-xs text-muted-foreground uppercase tracking-wider mt-0.5">
-                Satisfação
+                Todo o Brasil
               </p>
             </div>
           </div>

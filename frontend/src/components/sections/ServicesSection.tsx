@@ -1,4 +1,16 @@
-import { MessageCircle, Receipt, BarChart3 } from "lucide-react";
+import Link from "next/link";
+import {
+  MessagesSquare,
+  Receipt,
+  BarChart3,
+  Layers,
+  ShoppingCart,
+  Smartphone,
+  ShieldCheck,
+  Server,
+  ArrowRight,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { AnimatedSection } from "@/components/common/AnimatedSection";
 import type { LucideIcon } from "lucide-react";
 
@@ -12,12 +24,12 @@ interface Service {
 
 const SERVICES: Service[] = [
   {
-    Icon: MessageCircle,
-    title: "Robôs de Atendimento WhatsApp",
+    Icon: MessagesSquare,
+    title: "Robôs de Atendimento Multicanal",
     description:
-      "Sua loja respondendo na hora, 24/7. O robô tira dúvidas, manda cardápio, agenda horário e só passa o cliente pro humano quando é necessário.",
+      "Sua loja respondendo na hora, 24/7, em qualquer canal: WhatsApp, Instagram, Facebook, Telegram ou Teams. O robô tira dúvidas, manda catálogo, agenda horário e só passa pro humano quando é necessário.",
     accent: "primary",
-    tags: ["24/7", "Cardápio", "Agendamento"],
+    tags: ["WhatsApp", "Instagram", "Facebook", "Teams"],
   },
   {
     Icon: Receipt,
@@ -34,6 +46,46 @@ const SERVICES: Service[] = [
       "O sistema te conta o que mais vende, em qual horário e pra qual cliente — e a IA sugere quando mandar promoção pra quem sumiu há um tempo.",
     accent: "primary",
     tags: ["O que mais vende", "Promoções", "Previsão"],
+  },
+  {
+    Icon: Layers,
+    title: "Desenvolvimento de SaaS",
+    description:
+      "Plataformas SaaS sob medida, do MVP ao produto robusto e multiusuário — prontas pra escalar com a sua empresa, com a IA embarcada onde faz diferença.",
+    accent: "accent",
+    tags: ["MVP", "Multiusuário", "Escalável"],
+  },
+  {
+    Icon: ShoppingCart,
+    title: "Sites & E-commerce",
+    description:
+      "Sites rápidos, landing pages e lojas online que vendem — integrados a pagamento, estoque e aos seus canais de atendimento.",
+    accent: "primary",
+    tags: ["Landing", "Loja online", "Pagamentos"],
+  },
+  {
+    Icon: Smartphone,
+    title: "Apps Web & Mobile",
+    description:
+      "Aplicativos web e mobile com experiência nativa, do protótipo à publicação nas lojas — conectados aos seus dados e à sua operação.",
+    accent: "accent",
+    tags: ["Web", "iOS", "Android"],
+  },
+  {
+    Icon: ShieldCheck,
+    title: "Segurança & Conformidade",
+    description:
+      "LGPD na prática e boas práticas alinhadas à ISO 27001: proteção de dados, gestão de acessos e backups pra sua empresa operar tranquila.",
+    accent: "primary",
+    tags: ["LGPD", "ISO 27001", "Backup"],
+  },
+  {
+    Icon: Server,
+    title: "Infraestrutura & Cloud",
+    description:
+      "Migração e gestão na nuvem em AWS, Google Cloud e Azure, com monitoramento, escalabilidade e custo sob controle.",
+    accent: "accent",
+    tags: ["AWS", "GCP", "Azure"],
   },
 ];
 
@@ -54,12 +106,13 @@ export function ServicesSection() {
             O que entregamos
           </p>
           <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-5">
-            Três ferramentas conversando{" "}
-            <span className="gradient-text">no piloto automático</span>
+            Da automação simples ao{" "}
+            <span className="gradient-text">SaaS robusto</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Você escolhe começar com uma ou com as três. Tudo conversa com
-            WhatsApp, planilha e impressora de cupom.
+            Soluções completas para qualquer tamanho de empresa — de automações
+            e SaaS a segurança, infraestrutura e nuvem. Tudo com IA pra acelerar
+            a entrega, o desempenho e a análise.
           </p>
         </AnimatedSection>
 
@@ -120,6 +173,15 @@ export function ServicesSection() {
             </AnimatedSection>
           ))}
         </div>
+
+        <AnimatedSection delay={0.2} direction="none" className="mt-12 text-center">
+          <Button variant="outline" size="lg" asChild>
+            <Link href="/solucoes">
+              Conhecer todas as soluções
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
+        </AnimatedSection>
       </div>
     </section>
   );

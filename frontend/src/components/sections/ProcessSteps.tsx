@@ -26,7 +26,7 @@ const STEPS: Step[] = [
     kicker: "Configurar",
     title: "Setup do sistema",
     description:
-      "Cadastramos seus produtos, conectamos seu WhatsApp e personalizamos o robô com o jeito da sua loja falar.",
+      "Cadastramos seus produtos, conectamos seus canais (WhatsApp, Instagram, Facebook, Teams…) e personalizamos o robô com o jeito da sua loja falar.",
     timing: "Semana 1",
     Icon: Settings2,
   },

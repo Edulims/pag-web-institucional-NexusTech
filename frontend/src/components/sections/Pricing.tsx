@@ -5,7 +5,7 @@ import { AnimatedSection } from "@/components/common/AnimatedSection";
 import { PLANS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
-export function Pricing() {
+export function Pricing({ showHeader = true }: { showHeader?: boolean }) {
   return (
     <section className="section-padding relative overflow-hidden">
       <div
@@ -17,19 +17,21 @@ export function Pricing() {
       />
 
       <div className="relative container-content">
-        <AnimatedSection className="text-center mb-16">
-          <p className="text-sm font-medium text-primary uppercase tracking-wider mb-3">
-            Planos e investimento
-          </p>
-          <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-5">
-            Cabe no orçamento.{" "}
-            <span className="gradient-text">Cresce junto com você.</span>
-          </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Assinatura mensal, setup incluso e suporte por WhatsApp.
-            Sem fidelidade — cancele quando quiser.
-          </p>
-        </AnimatedSection>
+        {showHeader && (
+          <AnimatedSection className="text-center mb-16">
+            <p className="text-sm font-medium text-primary uppercase tracking-wider mb-3">
+              Planos e investimento
+            </p>
+            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-5">
+              Cabe no orçamento.{" "}
+              <span className="gradient-text">Cresce junto com você.</span>
+            </h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
+              Assinatura mensal, setup incluso e suporte por WhatsApp.
+              Sem fidelidade — cancele quando quiser.
+            </p>
+          </AnimatedSection>
+        )}
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
           {PLANS.map((plan, i) => (
