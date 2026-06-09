@@ -1,35 +1,25 @@
 "use client";
 
-import { AnimatePresence, motion } from "framer-motion";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 
-const pageVariants = {
-  initial: { opacity: 0 },
-  animate: {
-    opacity: 1,
-    transition: { duration: 0.2, ease: "easeOut" },
-  },
-  exit: {
-    opacity: 0,
-    transition: { duration: 0 },
-  },
-};
-
+/**
+ * Transição de página leve, baseada apenas em CSS (animação de opacidade).
+ *
+ * Por que não Framer Motion / AnimatePresence aqui:
+ * - `mode="wait"` bloqueava a montagem da página nova até a saída da antiga
+ *   terminar, adicionando latência percebida a cada navegação.
+ * - Animar a página inteira via JS competia com a hidratação e o prefetch.
+ *
+ * A `key={pathname}` força o React a remontar a subárvore a cada rota, o que
+ * reinicia a animação CSS `page-in` (somente opacidade — barato p/ GPU).
+ */
 export function PageTransition({ children }: { children: ReactNode }) {
   const pathname = usePathname();
 
   return (
-    <AnimatePresence mode="wait" initial={false}>
-      <motion.div
-        key={pathname}
-        variants={pageVariants}
-        initial="initial"
-        animate="animate"
-        exit="exit"
-      >
-        {children}
-      </motion.div>
-    </AnimatePresence>
+    <div key={pathname} className="animate-page-in">
+      {children}
+    </div>
   );
 }
