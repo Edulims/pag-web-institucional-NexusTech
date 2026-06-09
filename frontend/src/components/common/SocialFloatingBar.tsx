@@ -2,7 +2,7 @@
 
 import { useState, type ReactNode } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Linkedin, Github, Instagram, X, Share2 } from "lucide-react";
+import { Linkedin, Instagram, X, Share2 } from "lucide-react";
 import { CONTACT_INFO } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
@@ -21,13 +21,6 @@ const socialLinks: SocialLink[] = [
     icon: <Linkedin className="h-5 w-5" />,
     color: "bg-[#0077b5]",
     hoverColor: "hover:bg-[#005885]",
-  },
-  {
-    label: "GitHub",
-    href: CONTACT_INFO.github,
-    icon: <Github className="h-5 w-5" />,
-    color: "bg-[#24292e]",
-    hoverColor: "hover:bg-[#1a1e22]",
   },
   {
     label: "Instagram",
@@ -73,7 +66,7 @@ const itemVariants = {
 export function SocialFloatingBar() {
   const [isOpen, setIsOpen] = useState(false);
 
-  const whatsappHref = `https://wa.me/${CONTACT_INFO.whatsapp}?text=Olá! Gostaria de conhecer melhor os serviços da Nexus Tech.`;
+  const whatsappHref = `https://wa.me/${CONTACT_INFO.whatsapp}?text=Olá! Gostaria de agendar uma demonstração gratuita da Simplifica.AI.`;
 
   return (
     <div

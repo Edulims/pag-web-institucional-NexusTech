@@ -1,30 +1,24 @@
 import type { Metadata } from "next";
-import dynamic from "next/dynamic";
 import { PageHeroImage } from "@/components/common/PageHeroImage";
-
-const ContactForm = dynamic(
-  () => import("@/components/sections/ContactForm").then((m) => m.ContactForm)
-);
-
-const ContactInfo = dynamic(
-  () => import("@/components/sections/ContactInfo").then((m) => m.ContactInfo)
-);
+import { ContactForm } from "@/components/sections/ContactForm";
+import { ContactInfo } from "@/components/sections/ContactInfo";
 
 export const metadata: Metadata = {
   title: "Contato",
-  description: "Entre em contato com a Nexus Tech.",
+  description:
+    "Agende uma demonstração gratuita da Simplifica.AI. Resposta em até 1 hora útil, atendimento remoto em todo o Brasil.",
 };
 
 export default function ContatoPage() {
   return (
     <>
       <PageHeroImage
-        badge="Contato"
-        title="Vamos construir"
-        titleAccent="algo juntos?"
-        description="Conte-nos sobre seu projeto. Respondemos em até 24 horas."
+        badge="Vamos conversar"
+        title="Agende sua"
+        titleAccent="demonstração gratuita"
+        description="A gente mostra, no seu negócio, onde a IA economiza tempo e recupera vendas — sem compromisso."
         imageUrl="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1400&q=75&fm=webp&auto=format"
-        imageAlt="Escritório moderno à noite"
+        imageAlt="Ambiente de trabalho moderno à noite"
       />
 
       <section className="section-padding">

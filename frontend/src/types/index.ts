@@ -47,3 +47,13 @@ export interface Testimonial {
   avatar: string;
   result: string;
 }
+
+export interface Plan {
+  name: string;
+  price: string;
+  period: string;
+  tagline: string;
+  features: string[];
+  badge?: string;
+  highlight?: boolean;
+}

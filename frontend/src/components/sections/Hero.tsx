@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Rocket, Users, ShieldCheck } from "lucide-react";
+import { ArrowRight, Store, Clock, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SITE_NAME } from "@/lib/constants";
 import type { CSSProperties } from "react";
@@ -22,9 +22,9 @@ interface HeroStat {
 
 const HERO_STATS: HeroStat[] = [
   {
-    Icon: Rocket,
-    value: "150+",
-    label: "Projetos entregues",
+    Icon: Store,
+    value: "+120",
+    label: "Negócios atendidos",
     iconClass: "text-primary",
     iconBg: "bg-primary/15",
     style: { top: "6%", right: "-2%" },
@@ -32,9 +32,9 @@ const HERO_STATS: HeroStat[] = [
     neonShadow: "0 0 20px hsl(217 91% 60% / 0.35), 0 8px 32px rgba(0,0,0,0.45)",
   },
   {
-    Icon: Users,
-    value: "40+",
-    label: "Especialistas",
+    Icon: Clock,
+    value: "14 dias",
+    label: "1ª automação no ar",
     iconClass: "text-accent",
     iconBg: "bg-accent/15",
     style: { top: "46%", left: "-8%" },
@@ -42,14 +42,14 @@ const HERO_STATS: HeroStat[] = [
     neonShadow: "0 0 20px hsl(280 100% 70% / 0.35), 0 8px 32px rgba(0,0,0,0.45)",
   },
   {
-    Icon: ShieldCheck,
-    value: "ISO 27001",
-    label: "Certificado",
-    iconClass: "text-green-400",
-    iconBg: "bg-green-400/15",
+    Icon: Star,
+    value: "4.9/5",
+    label: "Satisfação",
+    iconClass: "text-yellow-400",
+    iconBg: "bg-yellow-400/15",
     style: { bottom: "6%", right: "1%" },
     delay: 0.8,
-    neonShadow: "0 0 20px rgba(74,222,128,0.3), 0 8px 32px rgba(0,0,0,0.45)",
+    neonShadow: "0 0 20px rgba(250,204,21,0.3), 0 8px 32px rgba(0,0,0,0.45)",
   },
 ];
 
@@ -95,7 +95,7 @@ export function Hero() {
                 className="w-2 h-2 rounded-full bg-green-400 animate-pulse"
                 aria-hidden="true"
               />
-              Inovação · Segurança · Performance
+              IA simples · Sem jargão · Custo justo
             </motion.div>
 
             {/* Headline */}
@@ -112,13 +112,13 @@ export function Hero() {
                 initial={{ opacity: 0, x: -40 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.25 }}
-                className="text-5xl md:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight leading-none"
+                className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.05]"
               >
-                <span className="text-foreground/90 text-glow-white">TRANSFORMANDO</span>
+                <span className="text-foreground/90 text-glow-white">Inteligência Artificial</span>
                 <br />
-                <span className="gradient-text">IDEIAS EM</span>
+                <span className="gradient-text">trabalhando pelo</span>
                 <br />
-                <span className="text-foreground text-glow-primary">SOLUÇÕES</span>
+                <span className="text-foreground text-glow-primary">seu negócio, 24h por dia.</span>
               </motion.h1>
             </div>
 
@@ -129,8 +129,9 @@ export function Hero() {
               transition={{ delay: 0.35 }}
               className="text-lg text-muted-foreground max-w-md leading-relaxed"
             >
-              Construímos produtos digitais que geram resultados reais — do MVP
-              ao sistema enterprise, com tecnologia de ponta e foco em impacto.
+              Damos a PMEs e ao comércio local ferramentas, SaaS e automações de
+              ponta — e cortamos o custo das grandes empresas que pagam caro por
+              sistemas famosos.
             </motion.p>
 
             {/* CTAs */}
@@ -141,13 +142,13 @@ export function Hero() {
               className="flex flex-col sm:flex-row gap-4"
             >
               <Button variant="glow" size="xl" asChild>
-                <Link href="/cases">
-                  Ver Cases
+                <Link href="/contato">
+                  Agendar demonstração
                   <ArrowRight className="h-5 w-5" />
                 </Link>
               </Button>
               <Button variant="outline" size="xl" asChild>
-                <Link href="/contato">Fale Conosco</Link>
+                <Link href="/cases">Ver resultados</Link>
               </Button>
             </motion.div>
 
@@ -158,11 +159,12 @@ export function Hero() {
               transition={{ delay: 0.6 }}
               className="text-sm text-muted-foreground"
             >
-              <span className="text-foreground font-semibold">8+</span> anos ·{" "}
-              <span className="text-foreground font-semibold">150+</span>{" "}
-              projetos ·{" "}
-              <span className="text-foreground font-semibold">98%</span>{" "}
-              satisfação
+              <span className="text-foreground font-semibold">+120</span>{" "}
+              negócios ·{" "}
+              <span className="text-foreground font-semibold">14 dias</span> pra
+              ativar ·{" "}
+              <span className="text-foreground font-semibold">70%</span> mais
+              barato
             </motion.p>
           </div>
 

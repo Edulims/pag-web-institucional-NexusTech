@@ -1,10 +1,15 @@
 import Image from "next/image";
-import { Sparkles, Shield, Zap, Users } from "lucide-react";
+import { Sparkles, MessagesSquare, Wallet, Building2 } from "lucide-react";
 import { AnimatedSection } from "@/components/common/AnimatedSection";
 import { VALUES } from "@/lib/constants";
 import type { LucideIcon } from "lucide-react";
 
-const iconMap: Record<string, LucideIcon> = { Sparkles, Shield, Zap, Users };
+const iconMap: Record<string, LucideIcon> = {
+  Sparkles,
+  MessagesSquare,
+  Wallet,
+  Building2,
+};
 
 const VALUE_IMAGES = [
   "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&q=80&fm=webp&auto=format",
@@ -25,14 +30,16 @@ export function MissionValues() {
                 Nossa Missão
               </p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
-                Tecnologia que{" "}
-                <span className="gradient-text">transforma</span> negócios
+                Simplificar a IA e{" "}
+                <span className="gradient-text">democratizar</span> a tecnologia
+                para todos
               </h2>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                Somos uma empresa de tecnologia focada em criar experiências
-                digitais excepcionais. Acreditamos que tecnologia de qualidade
-                deve ser acessível e gerar impacto real nos negócios dos nossos
-                clientes.
+                Tornamos a Inteligência Artificial simples e acessível: levamos
+                ferramentas, SaaS e automações de ponta a PMEs e ao comércio
+                local — e, para a grande empresa, entregamos o mesmo poder dos
+                sistemas famosos por uma fração do custo. Tecnologia robusta sem
+                complicação e sem virar especialista em TI.
               </p>
             </div>
             <div

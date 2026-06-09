@@ -51,14 +51,14 @@ export function Highlights() {
       <div className="relative container-content">
         <AnimatedSection className="text-center mb-14">
           <p className="text-sm font-medium text-primary text-glow-primary uppercase tracking-wider mb-3">
-            Resultados que falam
+            Resultados na prática
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Números que comprovam{" "}
-            <span className="text-primary text-glow-primary">nossa entrega</span>
+            Números que mostram{" "}
+            <span className="text-primary text-glow-primary">o que muda</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto text-base">
-            Mais de uma década construindo produtos que geram impacto real para as empresas dos nossos clientes.
+            Quando a IA entra na operação, o comércio local economiza tempo, recupera vendas e para de pagar caro por sistema.
           </p>
         </AnimatedSection>
 
@@ -73,7 +73,7 @@ export function Highlights() {
           <div className="mt-14 flex items-center justify-center gap-4">
             <div className="h-px flex-1 max-w-xs bg-gradient-to-r from-transparent to-border" />
             <p className="text-xs text-muted-foreground uppercase tracking-widest px-4 whitespace-nowrap">
-              Clientes satisfeitos em todo o Brasil
+              Do bairro à corporação · Todo o Brasil
             </p>
             <div className="h-px flex-1 max-w-xs bg-gradient-to-l from-transparent to-border" />
           </div>

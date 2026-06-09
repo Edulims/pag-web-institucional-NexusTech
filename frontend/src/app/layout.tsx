@@ -28,7 +28,15 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
-  keywords: ["tecnologia", "desenvolvimento", "software", "inovação", "digital"],
+  keywords: [
+    "inteligência artificial",
+    "automação",
+    "PMEs",
+    "comércio local",
+    "robô de WhatsApp",
+    "gestão de vendas",
+    "SaaS acessível",
+  ],
   openGraph: {
     type: "website",
     locale: "pt_BR",

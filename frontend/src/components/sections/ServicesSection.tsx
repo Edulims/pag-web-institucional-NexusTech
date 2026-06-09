@@ -1,4 +1,4 @@
-import { Code2, Smartphone, ShoppingCart, Shield, Cpu, Cloud } from "lucide-react";
+import { MessageCircle, Receipt, BarChart3 } from "lucide-react";
 import { AnimatedSection } from "@/components/common/AnimatedSection";
 import type { LucideIcon } from "lucide-react";
 
@@ -12,52 +12,28 @@ interface Service {
 
 const SERVICES: Service[] = [
   {
-    Icon: Code2,
-    title: "Desenvolvimento Web",
+    Icon: MessageCircle,
+    title: "Robôs de Atendimento WhatsApp",
     description:
-      "Aplicações web escaláveis com React, Next.js e TypeScript. Do MVP ao produto enterprise com alta performance.",
+      "Sua loja respondendo na hora, 24/7. O robô tira dúvidas, manda cardápio, agenda horário e só passa o cliente pro humano quando é necessário.",
     accent: "primary",
-    tags: ["React", "Next.js", "TypeScript"],
+    tags: ["24/7", "Cardápio", "Agendamento"],
   },
   {
-    Icon: Smartphone,
-    title: "Apps Mobile",
+    Icon: Receipt,
+    title: "Gestão & Caixa Simplificado",
     description:
-      "Apps iOS e Android com React Native, experiência nativa, sincronização offline e push notifications.",
+      "Comanda no tablet ou celular, controle de estoque, fluxo de caixa e fechamento do dia em um botão. Adeus caderninho — olá relatório de verdade.",
     accent: "accent",
-    tags: ["React Native", "iOS", "Android"],
+    tags: ["Comanda digital", "Estoque", "Fluxo de caixa"],
   },
   {
-    Icon: ShoppingCart,
-    title: "E-commerce & B2B",
+    Icon: BarChart3,
+    title: "Painéis de Vendas com IA",
     description:
-      "Plataformas de venda integradas ao ERP, gestão de pedidos em tempo real e analytics avançado.",
+      "O sistema te conta o que mais vende, em qual horário e pra qual cliente — e a IA sugere quando mandar promoção pra quem sumiu há um tempo.",
     accent: "primary",
-    tags: ["B2B", "ERP", "Pagamentos"],
-  },
-  {
-    Icon: Shield,
-    title: "Fintech & Compliance",
-    description:
-      "Soluções financeiras seguras com conformidade ISO 27001, LGPD e certificações regulatórias.",
-    accent: "accent",
-    tags: ["ISO 27001", "LGPD", "OAuth2"],
-  },
-  {
-    Icon: Cpu,
-    title: "IoT & Automação",
-    description:
-      "Monitoramento industrial, manutenção preditiva com IA e dashboards em tempo real para a indústria 4.0.",
-    accent: "primary",
-    tags: ["IoT", "MQTT", "ML"],
-  },
-  {
-    Icon: Cloud,
-    title: "Cloud & DevOps",
-    description:
-      "Infraestrutura escalável em AWS, GCP e Azure com CI/CD automatizado, Kubernetes e observabilidade total.",
-    accent: "accent",
-    tags: ["AWS", "Docker", "Kubernetes"],
+    tags: ["O que mais vende", "Promoções", "Previsão"],
   },
 ];
 
@@ -75,15 +51,15 @@ export function ServicesSection() {
       <div className="relative container-content">
         <AnimatedSection className="text-center mb-16">
           <p className="text-sm font-medium text-primary uppercase tracking-wider mb-3">
-            O que fazemos
+            O que entregamos
           </p>
           <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-5">
-            Soluções para cada{" "}
-            <span className="gradient-text">desafio digital</span>
+            Três ferramentas conversando{" "}
+            <span className="gradient-text">no piloto automático</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Da consultoria ao produto finalizado — cobrimos todo o ciclo de
-            desenvolvimento com especialistas dedicados em cada área.
+            Você escolhe começar com uma ou com as três. Tudo conversa com
+            WhatsApp, planilha e impressora de cupom.
           </p>
         </AnimatedSection>
 

@@ -57,7 +57,7 @@ export function CaseGrid() {
             transition={{ duration: 0.2 }}
             className="text-center text-sm text-muted-foreground mb-8"
           >
-            {filtered.length} {filtered.length === 1 ? "projeto" : "projetos"} encontrado
+            {filtered.length} {filtered.length === 1 ? "case" : "cases"} encontrado
             {filtered.length !== 1 ? "s" : ""}
             {activeCategory !== "Todos" && (
               <> em <span className="text-primary font-medium">{activeCategory}</span></>

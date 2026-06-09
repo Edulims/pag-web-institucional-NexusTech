@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Zap, Mail, Phone, MapPin, Linkedin, Github, Instagram } from "lucide-react";
+import { Zap, Mail, Phone, MapPin, Linkedin, Instagram } from "lucide-react";
 import { NAV_LINKS, SITE_NAME, CONTACT_INFO } from "@/lib/constants";
 
 export function Footer() {
@@ -16,7 +16,7 @@ export function Footer() {
               <span className="font-bold text-lg">{SITE_NAME}</span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-              Transformando ideias em soluções digitais que impulsionam o crescimento do seu negócio.
+              IA simples e acessível para PMEs e o comércio local — do bairro à corporação, por um custo justo.
             </p>
             {/* Redes sociais */}
             <div className="flex items-center gap-2">
@@ -28,15 +28,6 @@ export function Footer() {
                 className="p-2 rounded-lg bg-secondary hover:bg-[#0077b5]/20 hover:text-[#0077b5] transition-colors text-muted-foreground"
               >
                 <Linkedin className="h-4 w-4" />
-              </a>
-              <a
-                href={CONTACT_INFO.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                className="p-2 rounded-lg bg-secondary hover:bg-primary/20 hover:text-primary transition-colors text-muted-foreground"
-              >
-                <Github className="h-4 w-4" />
               </a>
               <a
                 href={CONTACT_INFO.instagram}
@@ -101,10 +92,10 @@ export function Footer() {
 
         <div className="mt-8 pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground">
-            © 2025 {SITE_NAME}. Todos os direitos reservados.
+            © 2026 {SITE_NAME}. Todos os direitos reservados.
           </p>
           <p className="text-xs text-muted-foreground">
-            Construído com Next.js, FastAPI e muito café
+            IA simples · Tecnologia que cabe no bolso
           </p>
         </div>
       </div>

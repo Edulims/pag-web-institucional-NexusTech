@@ -28,29 +28,30 @@ export function HomeCTA() {
       <div className="relative container-content">
         <AnimatedSection className="text-center max-w-3xl mx-auto">
           <p className="text-sm font-medium text-primary uppercase tracking-wider mb-4">
-            Próximo passo
+            Próximos passos
           </p>
           <h2 className="text-4xl md:text-6xl font-extrabold text-foreground mb-6 leading-tight">
-            Pronto para{" "}
-            <span className="gradient-text">transformar</span>
+            30 minutos hoje podem{" "}
+            <span className="gradient-text">mudar</span>
             <br />
-            seu negócio?
+            o seu próximo mês.
           </h2>
           <p className="text-muted-foreground text-lg mb-10 max-w-xl mx-auto leading-relaxed">
-            Vamos entender seus desafios e construir juntos a solução que vai
-            levar sua empresa ao próximo nível.
+            Marque uma demonstração gratuita. A gente mostra, no seu negócio,
+            exatamente onde a IA economiza tempo e recupera vendas — sem
+            compromisso.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
             <Button variant="glow" size="xl" asChild>
               <Link href="/contato">
                 <MessageSquare className="h-5 w-5" />
-                Falar com um especialista
+                Agendar demonstração gratuita
               </Link>
             </Button>
             <Button variant="outline" size="xl" asChild>
               <Link href="/cases">
-                Ver nossos cases
+                Ver resultados reais
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>
@@ -59,23 +60,23 @@ export function HomeCTA() {
           {/* Social proof numbers */}
           <div className="flex items-center justify-center gap-8 md:gap-16 text-center">
             <div>
-              <p className="text-2xl font-bold text-foreground">150+</p>
+              <p className="text-2xl font-bold text-foreground">+120</p>
               <p className="text-xs text-muted-foreground uppercase tracking-wider mt-0.5">
-                Projetos entregues
+                Negócios atendidos
               </p>
             </div>
             <div className="w-px h-8 bg-border" />
             <div>
-              <p className="text-2xl font-bold text-foreground">98%</p>
+              <p className="text-2xl font-bold text-foreground">14 dias</p>
+              <p className="text-xs text-muted-foreground uppercase tracking-wider mt-0.5">
+                Pra ativar
+              </p>
+            </div>
+            <div className="w-px h-8 bg-border" />
+            <div>
+              <p className="text-2xl font-bold text-foreground">4.9/5</p>
               <p className="text-xs text-muted-foreground uppercase tracking-wider mt-0.5">
                 Satisfação
-              </p>
-            </div>
-            <div className="w-px h-8 bg-border" />
-            <div>
-              <p className="text-2xl font-bold text-foreground">8+</p>
-              <p className="text-xs text-muted-foreground uppercase tracking-wider mt-0.5">
-                Anos de mercado
               </p>
             </div>
           </div>

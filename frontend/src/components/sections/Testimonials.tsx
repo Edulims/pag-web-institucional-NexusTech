@@ -11,11 +11,11 @@ export function Testimonials() {
             Depoimentos
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            O que nossos{" "}
-            <span className="gradient-text">clientes dizem</span>
+            O que muda quando a{" "}
+            <span className="gradient-text">IA entra na operação</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            Resultados que falam por si. Parceiros que recomendam.
+            Casos anonimizados de clientes ativos. Resultados medidos nos primeiros 90 dias.
           </p>
         </AnimatedSection>
 

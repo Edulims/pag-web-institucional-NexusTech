@@ -21,9 +21,9 @@ export function ContactForm() {
       />
 
       <div className="p-8">
-        <h2 className="text-2xl font-bold text-foreground mb-1">Envie uma mensagem</h2>
+        <h2 className="text-2xl font-bold text-foreground mb-1">Agende sua demonstração</h2>
         <p className="text-muted-foreground mb-8 text-sm">
-          Preencha o formulário e retornaremos em até 24h.
+          Preencha o formulário e respondemos em até 1 hora útil.
         </p>
 
         <AnimatePresence mode="wait">
@@ -45,9 +45,9 @@ export function ContactForm() {
                   transition={{ duration: 2, repeat: Infinity }}
                 />
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">Mensagem enviada!</h3>
+              <h3 className="text-xl font-semibold text-foreground mb-2">Recebemos seu pedido!</h3>
               <p className="text-muted-foreground text-sm max-w-xs">
-                Recebemos sua mensagem e entraremos em contato em breve. Fique de olho no seu email!
+                Entraremos em contato em até 1 hora útil para marcar sua demonstração gratuita. Fique de olho no WhatsApp!
               </p>
             </motion.div>
           ) : (

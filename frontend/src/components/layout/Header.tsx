@@ -62,7 +62,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <ThemeToggle />
             <Button asChild size="sm" className="hidden md:inline-flex">
-              <Link href="/contato">Fale Conosco</Link>
+              <Link href="/contato">Agendar demo</Link>
             </Button>
             <Button
               variant="ghost"
@@ -104,7 +104,7 @@ export function Header() {
               ))}
               <Button asChild className="mt-2">
                 <Link href="/contato" onClick={() => setIsMenuOpen(false)}>
-                  Fale Conosco
+                  Agendar demo
                 </Link>
               </Button>
             </nav>

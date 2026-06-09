@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Linkedin, Github, Clock } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Clock } from "lucide-react";
 import { AnimatedSection } from "@/components/common/AnimatedSection";
 import { CONTACT_INFO } from "@/lib/constants";
 
@@ -18,18 +18,19 @@ function WhatsAppIcon({ className }: { className?: string }) {
 }
 
 export function ContactInfo() {
-  const whatsappHref = `https://wa.me/${CONTACT_INFO.whatsapp}?text=Olá! Gostaria de conhecer melhor os serviços da Nexus Tech.`;
+  const whatsappHref = `https://wa.me/${CONTACT_INFO.whatsapp}?text=Olá! Gostaria de agendar uma demonstração gratuita da Simplifica.AI.`;
 
   return (
     <div className="space-y-8">
       <AnimatedSection direction="left">
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-          Vamos conversar sobre{" "}
-          <span className="gradient-text">seu projeto</span>
+          30 minutos hoje podem mudar{" "}
+          <span className="gradient-text">o seu próximo mês</span>
         </h2>
         <p className="text-muted-foreground text-lg leading-relaxed">
-          Estamos prontos para entender seus desafios e propor soluções que realmente
-          façam diferença no seu negócio.
+          Marque uma demonstração gratuita. A gente mostra, no seu negócio,
+          exatamente onde a IA economiza tempo e recupera vendas — sem
+          compromisso.
         </p>
       </AnimatedSection>
 
@@ -93,8 +94,8 @@ export function ContactInfo() {
             <Clock className="h-5 w-5 text-primary" />
           </div>
           <div>
-            <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">Horário</p>
-            <span className="text-foreground font-medium text-sm">Seg–Sex, 9h–18h</span>
+            <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">Atendimento</p>
+            <span className="text-foreground font-medium text-sm">{CONTACT_INFO.hours}</span>
           </div>
         </div>
       </AnimatedSection>
@@ -111,16 +112,6 @@ export function ContactInfo() {
           >
             <Linkedin className="h-4 w-4" />
             LinkedIn
-          </a>
-          <a
-            href={CONTACT_INFO.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            className="flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border bg-card hover:bg-primary/10 hover:border-primary/50 hover:text-primary transition-all text-sm font-medium"
-          >
-            <Github className="h-4 w-4" />
-            GitHub
           </a>
           <a
             href={CONTACT_INFO.instagram}

@@ -1,25 +1,27 @@
 import {
-  Cloud,
-  Code2,
-  Database,
-  Zap,
-  Box,
+  MessageCircle,
+  FileSpreadsheet,
+  Printer,
+  Smartphone,
   CreditCard,
-  Shield,
-  Award,
-  Lock,
+  UtensilsCrossed,
+  Instagram,
+  CalendarClock,
   BadgeCheck,
+  Rocket,
+  Headphones,
+  MapPin,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { LucideIcon } from "lucide-react";
 
-interface TechItem {
+interface ToolItem {
   name: string;
   Icon: LucideIcon;
   color: string;
 }
 
-interface CertItem {
+interface TrustItem {
   name: string;
   label: string;
   Icon: LucideIcon;
@@ -27,49 +29,46 @@ interface CertItem {
   bgClass: string;
 }
 
-const TECH_ITEMS: TechItem[] = [
-  { name: "AWS", Icon: Cloud, color: "#FF9900" },
-  { name: "Google Cloud", Icon: Cloud, color: "#4285F4" },
-  { name: "Microsoft Azure", Icon: Cloud, color: "#0078D4" },
-  { name: "Next.js", Icon: Code2, color: "#ffffff" },
-  { name: "React", Icon: Code2, color: "#61DAFB" },
-  { name: "TypeScript", Icon: Code2, color: "#3178C6" },
-  { name: "Python", Icon: Zap, color: "#FFD43B" },
-  { name: "FastAPI", Icon: Zap, color: "#009688" },
-  { name: "PostgreSQL", Icon: Database, color: "#336791" },
-  { name: "Redis", Icon: Database, color: "#DC382D" },
-  { name: "Docker", Icon: Box, color: "#2496ED" },
-  { name: "Stripe", Icon: CreditCard, color: "#635BFF" },
+// Ferramentas que o cliente já usa — a Simplifica.AI conversa com todas
+const TOOLS: ToolItem[] = [
+  { name: "WhatsApp", Icon: MessageCircle, color: "#25D366" },
+  { name: "Planilha / Excel", Icon: FileSpreadsheet, color: "#21A366" },
+  { name: "Impressora de cupom", Icon: Printer, color: "#94A3B8" },
+  { name: "Tablet & Celular", Icon: Smartphone, color: "#3b82f6" },
+  { name: "PIX & Maquininha", Icon: CreditCard, color: "#32BCAD" },
+  { name: "Cardápio digital", Icon: UtensilsCrossed, color: "#F59E0B" },
+  { name: "Instagram", Icon: Instagram, color: "#E1306C" },
+  { name: "Agenda online", Icon: CalendarClock, color: "#bf5af2" },
 ];
 
-const CERTIFICATIONS: CertItem[] = [
+const TRUST: TrustItem[] = [
   {
-    name: "ISO 27001",
-    label: "Segurança da Informação",
-    Icon: Shield,
+    name: "Sem fidelidade",
+    label: "Cancele quando quiser",
+    Icon: BadgeCheck,
     colorClass: "text-green-400",
     bgClass: "bg-green-400/10 border-green-400/25 hover:shadow-neon-green",
   },
   {
-    name: "AWS Partner",
-    label: "Cloud Solutions",
-    Icon: Award,
-    colorClass: "text-yellow-400",
-    bgClass: "bg-yellow-400/10 border-yellow-400/25 hover:shadow-neon-yellow",
-  },
-  {
-    name: "LGPD Compliant",
-    label: "Proteção de Dados",
-    Icon: Lock,
-    colorClass: "text-blue-400",
-    bgClass: "bg-blue-400/10 border-blue-400/25 hover:shadow-neon-primary",
-  },
-  {
-    name: "Google Partner",
-    label: "Cloud Platform",
-    Icon: BadgeCheck,
+    name: "Setup incluso",
+    label: "A gente configura pra você",
+    Icon: Rocket,
     colorClass: "text-primary",
     bgClass: "bg-primary/10 border-primary/25 hover:shadow-neon-primary",
+  },
+  {
+    name: "Suporte WhatsApp",
+    label: "Resposta em até 1h útil",
+    Icon: Headphones,
+    colorClass: "text-accent",
+    bgClass: "bg-accent/10 border-accent/25 hover:shadow-neon-accent",
+  },
+  {
+    name: "Todo o Brasil",
+    label: "Atendimento 100% remoto",
+    Icon: MapPin,
+    colorClass: "text-yellow-400",
+    bgClass: "bg-yellow-400/10 border-yellow-400/25 hover:shadow-neon-yellow",
   },
 ];
 
@@ -81,14 +80,14 @@ export function PartnerMarquee() {
         <div className="flex items-center gap-4 mb-8">
           <div className="h-px flex-1 bg-border/60" />
           <p className="text-xs font-semibold text-muted-foreground uppercase tracking-widest whitespace-nowrap px-2">
-            Stack de Tecnologia & Parcerias
+            Funciona com o que você já usa
           </p>
           <div className="h-px flex-1 bg-border/60" />
         </div>
 
-        {/* Tech grid */}
-        <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3 mb-8">
-          {TECH_ITEMS.map(({ name, Icon, color }) => (
+        {/* Grid de ferramentas */}
+        <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-3 mb-8">
+          {TOOLS.map(({ name, Icon, color }) => (
             <div
               key={name}
               className="group flex flex-col items-center gap-2 p-3 rounded-xl border border-border/40 bg-background/30 hover:border-border hover:bg-card/80 transition-all duration-200"
@@ -110,18 +109,18 @@ export function PartnerMarquee() {
           ))}
         </div>
 
-        {/* Certifications divider */}
+        {/* Divisor selos */}
         <div className="flex items-center gap-4 mb-5">
           <div className="h-px flex-1 bg-border/40" />
           <p className="text-[10px] font-semibold text-muted-foreground/50 uppercase tracking-widest whitespace-nowrap">
-            Certificações & Compliance
+            Por que é simples confiar
           </p>
           <div className="h-px flex-1 bg-border/40" />
         </div>
 
-        {/* Certification badges */}
+        {/* Selos de confiança */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-          {CERTIFICATIONS.map(({ name, label, Icon, colorClass, bgClass }) => (
+          {TRUST.map(({ name, label, Icon, colorClass, bgClass }) => (
             <div
               key={name}
               className={cn(
