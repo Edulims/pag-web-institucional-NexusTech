@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { PageHeroImage } from "@/components/common/PageHeroImage";
 import { MissionValues } from "@/components/sections/MissionValues";
+import { Team } from "@/components/sections/Team";
 
 export const metadata: Metadata = {
   title: "Quem Somos",
   description:
-    "A Simplifica.AI democratiza a Inteligência Artificial para PMEs e o comércio local. Conheça nossa missão e como trabalhamos.",
+    "A Simplifica.AI democratiza a Inteligência Artificial para PMEs e o comércio local. Conheça o time, a missão e como trabalhamos.",
 };
 
 export default function QuemSomosPage() {
@@ -20,6 +21,7 @@ export default function QuemSomosPage() {
         imageAlt="Equipe Simplifica.AI em reunião de trabalho"
       />
       <MissionValues />
+      <Team />
     </>
   );
 }

@@ -148,7 +148,7 @@ export function Hero() {
                 </Link>
               </Button>
               <Button variant="outline" size="xl" asChild>
-                <Link href="/cases">Ver resultados</Link>
+                <Link href="/solucoes">Conhecer soluções</Link>
               </Button>
             </motion.div>
 

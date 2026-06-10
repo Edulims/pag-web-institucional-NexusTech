@@ -9,6 +9,7 @@ export interface TeamMember {
   bio: string;
   avatar: string;
   linkedin: string;
+  tags?: string[];
 }
 
 export interface Stat {

@@ -50,8 +50,8 @@ export function HomeCTA() {
               </Link>
             </Button>
             <Button variant="outline" size="xl" asChild>
-              <Link href="/cases">
-                Ver resultados reais
+              <Link href="/solucoes">
+                Conhecer as soluções
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>

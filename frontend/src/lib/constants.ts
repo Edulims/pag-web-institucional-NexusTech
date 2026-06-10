@@ -1,4 +1,4 @@
-import type { Testimonial, Plan } from "@/types";
+import type { Testimonial, Plan, TeamMember } from "@/types";
 
 export const SITE_NAME = "Simplifica.AI";
 export const SITE_TAGLINE = "IA simples, tecnologia que cabe no bolso";
@@ -9,15 +9,16 @@ export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Soluções", href: "/solucoes" },
   { label: "Planos", href: "/planos" },
-  { label: "Cases", href: "/cases" },
   { label: "Quem Somos", href: "/quem-somos" },
   { label: "Contato", href: "/contato" },
+  // Cases temporariamente fora do menu até organizar os casos reais.
+  // Para reativar: { label: "Cases", href: "/cases" },
 ];
 
 export const STATS = [
   { value: 24, suffix: "/7", label: "Atendimento no automático" },
-  { value: 5, suffix: "", label: "Canais de atendimento integrados" },
-  { value: 1, suffix: "h", label: "Resposta no horário útil" },
+  { value: 5, suffix: "+", label: "Canais de atendimento integrados" },
+  { value: 14, suffix: " dias", label: "Pra começar a funcionar" },
   { value: 100, suffix: "%", label: "Remoto, em todo o Brasil" },
 ];
 
@@ -46,6 +47,38 @@ export const VALUES = [
     title: "Do bairro à corporação",
     description:
       "Da padaria da esquina à rede de lojas: tecnologia robusta que cresce junto com você, no ritmo do seu negócio.",
+  },
+];
+
+// Time da Simplifica.AI. avatar: "" usa o fallback de iniciais; quando houver
+// foto, apontar para um arquivo em /public/team (ex.: "/team/eduardo.jpg").
+export const TEAM: TeamMember[] = [
+  {
+    name: "Eduardo Lima",
+    role: "Fundador",
+    bio: "Idealizador da Simplifica.AI. Atua com arquitetura de software e de soluções, segurança da informação e nuvem, e desenvolvimento orientado por IA (vibe coding). Base em cibersegurança e certificações Microsoft Azure (AZ-900, SC-900).",
+    avatar: "/team/eduardo.png",
+    linkedin: "https://www.linkedin.com/in/eduardolimapublic/",
+    tags: [
+      "Arquitetura de Software",
+      "Arquitetura de Soluções",
+      "Segurança da Informação",
+      "Cloud",
+      "Dev orientado por IA",
+    ],
+  },
+  {
+    name: "Lucas Nunes",
+    role: "Co-fundador",
+    bio: "Cientista de dados e desenvolvedor, com foco em Inteligência Artificial e IA generativa. Transforma dados em soluções e automações orientadas por IA (vibe coding).",
+    avatar: "/team/lucas.png",
+    linkedin: "https://www.linkedin.com/in/lucas-nunes-75a028137/",
+    tags: [
+      "Cientista de Dados",
+      "Desenvolvimento",
+      "IA & IA Generativa",
+      "Dev orientado por IA",
+    ],
   },
 ];
 

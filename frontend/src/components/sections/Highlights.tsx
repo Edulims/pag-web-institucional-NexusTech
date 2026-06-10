@@ -58,7 +58,7 @@ export function Highlights() {
             <span className="text-primary text-glow-primary">desde o dia 1</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto text-base">
-            Empresa nova, tecnologia de ponta: atendimento multicanal no automático, setup por nossa conta e sem fidelidade.
+            Empresa nova, tecnologia de ponta: atendimento multicanal no automático, no ar em 14 dias e com o setup por nossa conta.
           </p>
         </AnimatedSection>
 
