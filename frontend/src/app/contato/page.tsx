@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageHeroImage } from "@/components/common/PageHeroImage";
-import { ContactForm } from "@/components/sections/ContactForm";
+import { ContactCTA } from "@/components/sections/ContactCTA";
 import { ContactInfo } from "@/components/sections/ContactInfo";
 
 export const metadata: Metadata = {
@@ -27,9 +27,9 @@ export default function ContatoPage() {
             {/* Coluna esquerda: informações de contato */}
             <ContactInfo />
 
-            {/* Coluna direita: formulário */}
+            {/* Coluna direita: chamada direta (WhatsApp / e-mail) */}
             <div className="lg:sticky lg:top-8">
-              <ContactForm />
+              <ContactCTA />
             </div>
           </div>
         </div>
